@@ -28,7 +28,7 @@ index 72c2e1ce3e8d..f6ea2d4365a7 100644
  #include <linux/module.h>
  #include <linux/mutex.h>
  #include <linux/slab.h>
-@@ -35,12 +41,22 @@
+@@ -35,12 +41,21 @@
  #include <linux/string.h>
  #include <linux/sysfs.h>
  #include <linux/unaligned.h>
@@ -124,7 +124,7 @@ index 72c2e1ce3e8d..f6ea2d4365a7 100644
  	struct completion output_done;
  
  	u32 report_descriptor_crc32;	/* HID report descriptor crc32 checksum. */
-@@ -142,10 +200,74 @@ struct spi_hid {
+@@ -142,10 +200,72 @@ struct spi_hid {
  	u32 bus_error_count;
  	int bus_last_error;
  	u32 dir_count;	/* device initiated reset count. */

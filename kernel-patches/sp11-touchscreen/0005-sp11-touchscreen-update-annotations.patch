@@ -8,7 +8,7 @@ Kconfig symbols. Add matching annotations so check-config passes.
 
 --- a/debian.qcom-x1e/config/annotations
 +++ b/debian.qcom-x1e/config/annotations
-@@ -11459,6 +11459,9 @@ CONFIG_SPI_FSL_LPSPI                            policy<{'arm64': 'm'}>
+@@ -11459,6 +11459,10 @@ CONFIG_SPI_FSL_LPSPI                            policy<{'arm64': 'm'}>
  CONFIG_SPI_FSL_QUADSPI                          policy<{'arm64': 'm'}>
  CONFIG_SPI_FSL_SPI                              policy<{'arm64': 'y'}>
  CONFIG_SPI_GPIO                                 policy<{'arm64': 'm'}>

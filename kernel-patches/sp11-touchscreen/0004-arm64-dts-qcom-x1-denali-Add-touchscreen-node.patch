@@ -46,7 +46,7 @@ index 950dc91..d91396c 100644
  	vreg_wcn_3p3: regulator-wcn-3p3 {
  		compatible = "regulator-fixed";
  
-@@ -1208,8 +1222,72 @@
+@@ -1208,8 +1222,80 @@
  		drive-strength = <2>;
  		bias-disable;
  	};

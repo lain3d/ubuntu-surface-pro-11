@@ -147,7 +147,7 @@ index 23c6d3a37341..79b3a7e43592 100644
  	} else if (xfer->tx_buf) {
  		peripheral.cmd = SPI_TX;
  		peripheral.rx_len = 0;
-@@ -449,6 +562,34 @@ static int setup_gsi_xfer(struct spi_transfer *xfer, struct spi_geni_master *mas
+@@ -449,6 +562,27 @@ static int setup_gsi_xfer(struct spi_transfer *xfer, struct spi_geni_master *mas
  	 */
  	peripheral.fragmentation = list_is_last(&xfer->transfer_list, &spi->cur_msg->transfers) ?
  				   xfer->cs_change : !xfer->cs_change;

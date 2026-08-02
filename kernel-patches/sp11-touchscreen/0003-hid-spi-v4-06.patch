@@ -16,7 +16,7 @@ diff --git a/drivers/hid/spi-hid/spi-hid-core.c b/drivers/hid/spi-hid/spi-hid-co
 index f6ea2d4365a7..ef527999d6dc 100644
 --- a/drivers/hid/spi-hid/spi-hid-core.c
 +++ b/drivers/hid/spi-hid/spi-hid-core.c
-@@ -44,6 +44,11 @@
+@@ -44,5 +44,10 @@
  #include <linux/wait.h>
  #include <linux/workqueue.h>
  
